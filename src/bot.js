@@ -365,10 +365,9 @@ async function handleVirtualPago(from, s, body, mediaUrl, tel, demo) {
 function msgInfo() {
   return (
     `*Horarios de atención:*\n` +
-    `Lunes a viernes: 7:00–20:00hs\n` +
-    `Sábados: 8:00–14:00hs\n\n` +
-    `*Dirección:* Av. San Martín 1420, Santiago del Estero\n\n` +
-    `*Teléfono:* (0385) 422-0000\n\n` +
+    `Lunes a viernes: 9:00–22:00hs\n\n` +
+    `*Dirección:* Garibaldi 662, Santiago del Estero\n\n` +
+    `*Teléfono:* (0385) 4 71-1475\n\n` +
     `*Email:* turnos@medcentrosalud.com.ar\n\n` +
     `Escribí *hola* para volver al menú.`
   );
